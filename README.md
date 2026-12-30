@@ -1,5 +1,5 @@
 # Karna website
-Explains Karna to everybody: one working day in a CA office, with three things to try. **Still private.** The owner decides when it opens.
+Explains Karna to everybody: one working day in a CA office, with three things to try.
 
 A plain website: no build, no packages, no cookies, nothing from other servers.
 
@@ -16,11 +16,10 @@ A plain website: no build, no packages, no cookies, nothing from other servers.
 
 The tools need the folder `Karna` beside this one, with built pages.
 
-## Before it goes public
-1. The name “Karna” is checked for trademarks.
-2. A native speaker has read the Hindi and Gujarati message.
-3. The texts still say the truth: what is tested, what is released, who checked it.
-4. Somebody decides whether visitors get a way to write to us. Today there is none.
-5. Take out the line `robots` in `index.html`.
+## Still open
+1. The name “Karna” is not checked for trademarks. Until then the line `robots` in `index.html` asks search engines to leave the page out.
+2. A native speaker has to read the Hindi and Gujarati message. The page says so.
+3. After each change of the app: do the texts still say the truth?
+4. Visitors have no way to write to us yet.
 
 Made-up people and clients only. No names of real people, offices or other products.
