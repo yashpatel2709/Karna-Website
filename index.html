@@ -1,0 +1,129 @@
+<!doctype html>
+<html lang="en-IN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self' data:; font-src 'self'; base-uri 'none'; form-action 'none'">
+<meta name="referrer" content="no-referrer">
+<meta name="robots" content="noindex"><!-- take this line out on the day the site goes public -->
+<title>Karna: the office desk of a CA firm</title>
+<meta name="description" content="Karna plans the work of a CA office in India: which client, which return, which last day, who does it, what is missing, and whether it is really finished.">
+<meta name="theme-color" content="#ffb31a">
+<link rel="icon" href="mark.svg" type="image/svg+xml">
+<link rel="preload" href="fonts/hind-latin-700-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#main">Go to the text</a>
+<svg width="0" height="0" class="defs" aria-hidden="true"><symbol id="mark" viewBox="12 0 40 64"><circle cx="32" cy="38" r="15" fill="none" stroke="var(--ring, #fff)" stroke-width="6"/><path d="M32 2 44 24l-8.5-3.5V62h-7V20.5L20 24z" fill="var(--arrow, #c4122f)"/></symbol></svg>
+
+<header class="top">
+  <a class="name" href="#main"><svg aria-hidden="true"><use href="#mark"/></svg>Karna</a>
+  <nav aria-label="On this page"><a href="#day">One day</a><a href="#all">Everything in it</a><a href="#not">What it doesn’t do</a><a href="#ask">Questions</a></nav>
+</header>
+<div class="sky" aria-hidden="true"><div class="sun"></div></div>
+
+<main id="main">
+  <section class="hero">
+    <svg class="giant" aria-hidden="true"><use href="#mark"/></svg>
+    <h1>Filed?<br>Checked?<br>Proven?</h1>
+    <div class="lead">
+      <p>Karna is the desk of a CA office in India. It knows which return is due for which client, who is working on it, and what is still missing. <b>And nothing counts as done without a proof.</b></p>
+      <p class="buttons"><a class="button main" href="#proof">Try to finish a task</a><a class="button" href="#day">Walk through a day</a></p>
+    </div>
+    <p class="state">Version 1 is built and is being tested with made-up clients. It is not released yet.</p>
+  </section>
+
+  <section class="hour" id="day" data-hour="9:30">
+    <div class="words"><p class="clock">9:30</p><h2>The day begins with one page</h2>
+      <p>What is late. What is due today. What waits for my check. Meera, the partner, sees that Ravi has three late tasks and is ill today. She ticks them and gives them to Anita.</p>
+      <p>Staff see only the clients that were given to them. The server decides that on every request, not the page.</p></div>
+    <figure class="screen"><img src="pictures/today.webp" width="1920" height="1200" alt="The morning page: 11 late tasks, the next seven days as numbers, and the open work of each person"><figcaption>The real page, with an office that we made up.</figcaption></figure>
+  </section>
+
+  <section class="hour" id="follow" data-hour="10:15">
+    <div class="words"><p class="clock">10:15</p><h2>Say once what applies. The tasks follow.</h2>
+      <p>A new client? Say what applies to them, and from when. Karna makes each task by itself, with its last day and the person who does it. Never twice, and also after days when the computer was off.</p>
+      <p><b>Try it:</b> choose what applies to a client in Gujarat.</p>
+      <div class="choices" id="choices">
+        <label class="pick"><span>GST</span><select id="gst"><option value="gst:monthly">every month</option><option value="gst:quarterly">every quarter</option><option value="gst:composition">composition</option><option value="">does not apply</option></select></label>
+        <label class="tick"><input type="checkbox" value="tds:yes" checked>TDS</label>
+        <label class="tick"><input type="checkbox" value="pf_esi:yes">PF and ESI</label>
+        <label class="tick"><input type="checkbox" value="advance_tax:four">Advance tax</label>
+      </div></div>
+    <div class="wide"><p id="count" role="status"></p><div id="months"></div><p class="small">Usual last days, from the rules in Karna. No CA has confirmed them yet, so don’t use them for real work.</p></div>
+  </section>
+
+  <section class="hour turned" id="papers" data-hour="11:40">
+    <div class="words"><p class="clock">11:40</p><h2>The bank statement is missing. Again.</h2>
+      <p>Karna keeps a list of papers for each task and writes the message to the client. You send it yourself, from your own phone. At the counter, a photo of a paper goes straight to its task.</p>
+      <div class="tabs" role="group" aria-label="Language of the message"><button type="button" data-say="gu" aria-pressed="true" lang="gu">ગુજરાતી</button><button type="button" data-say="hi" aria-pressed="false" lang="hi">हिन्दी</button><button type="button" data-say="en" aria-pressed="false">English</button></div>
+      <p class="message" id="message" aria-live="polite"></p>
+      <p class="small">A native speaker still has to read the Hindi and Gujarati.</p></div>
+    <figure class="phone"><img src="pictures/phone-task.webp" width="780" height="1560" loading="lazy" alt="A task on a phone: two papers are still missing"><figcaption>On the phone, inside the Wi-Fi of the office.</figcaption></figure>
+  </section>
+
+  <section class="hour" id="proof" data-hour="15:00">
+    <div class="words"><p class="clock">15:00</p><h2>Now try to cheat</h2>
+      <p>This GSTR-3B is almost finished. Bring it to “Done”. Karna will ask for the number that the government’s portal gives you, or for a reason with your name on it.</p>
+      <p>Nobody checks their own work, except a partner, and then the history says so.</p></div>
+    <div class="task" id="task">
+      <p class="who">Patel Garden (made up)</p><h3>GSTR-3B December 2026</h3>
+      <ol class="way" id="way"></ol>
+      <div id="step" aria-live="polite"></div>
+      <div class="log"><h4>History</h4><ol id="log"></ol></div>
+    </div>
+  </section>
+
+  <section class="hour evening" id="close" data-hour="19:00">
+    <div class="words"><p class="clock">19:00</p><h2>The office closes. The data stays.</h2>
+      <p>Karna runs on a computer in the office. There is no cloud and no account with us, and it sends nothing to the internet by itself.</p></div>
+    <ul class="facts">
+      <li><b>A locked backup each day</b>, on a disk that you choose. With one click, Karna tries out whether it opens again.</li>
+      <li><b>A history that can’t be changed.</b> Who, when, before and after. A mistake gets a second entry, not an eraser.</li>
+      <li><b>No passwords of government portals</b>, not even locked ones. If such a list leaks, somebody can act for all your clients.</li>
+      <li><b>Phones come in with a code</b> that works once. A lost phone is taken off the list.</li>
+    </ul>
+  </section>
+
+  <section class="all" id="all">
+    <h2>Everything in it</h2>
+    <div class="groups">
+      <div><h3>Clients</h3><ul><li>Details, contact, language, groups of clients that belong together</li><li>Import from Excel, with every problem shown before saving</li><li>What applies, with a day from which it counts</li><li>A client who leaves in the middle of a month</li><li>Signatures, licences and agreements that run out</li></ul></div>
+      <div><h3>Work</h3><ul><li>GST, TDS, PF and ESI, income tax, advance tax, tax audit, company law</li><li>Own tasks, also ones that come again</li><li>Last days that the government has moved, for all clients at once</li><li>Stages, the check of a CA, proof</li><li>Checklists and comments</li><li>A list, a board, and a search over everything</li></ul></div>
+      <div><h3>Papers</h3><ul><li>What is missing, for each client</li><li>A ready message in English, Hindi or Gujarati</li><li>Photos and PDFs at the task</li><li>A list of all UDINs that were entered</li></ul></div>
+      <div><h3>People</h3><ul><li>Partner, checker, staff: each with an own login</li><li>Somebody is ill or leaves: hand over the work in a few clicks</li><li>Hours for each client</li><li>Attendance and days off, without watching where anybody is</li></ul></div>
+      <div><h3>Money</h3><ul><li>What was agreed, billed, paid and is open</li><li>Bills with GST, credit notes, print or PDF. Marked as a trial until a CA has checked one</li><li>A bill from finished tasks</li><li>A reminder to copy</li></ul></div>
+      <div><h3>Office</h3><ul><li>Lists for Excel</li><li>Phones and other computers in the office network</li><li>Locked backup and restore</li><li>One double-click to start, one to close</li></ul></div>
+    </div>
+    <div class="look" id="look"><div class="tabs" role="group" aria-label="Choose a page"><button type="button" data-show="board" aria-pressed="true">Board</button><button type="button" data-show="client" aria-pressed="false">Client</button><button type="button" data-show="renewals" aria-pressed="false">Renewals</button><button type="button" data-show="fees" aria-pressed="false">Fees</button><button type="button" data-show="attendance" aria-pressed="false">Attendance</button></div>
+      <figure class="screen"><img id="shown" src="pictures/board.webp" width="1920" height="1200" loading="lazy" alt="The page Board in Karna, with made-up clients"></figure></div>
+  </section>
+
+  <section class="not" id="not">
+    <div><h2>What Karna doesn’t do</h2><p>Better that you read it here than find out later.</p></div>
+    <dl>
+      <div><dt>It files nothing, pays nothing and signs nothing.</dt><dd>You do that on the portal, as always. Karna remembers it.</dd></div>
+      <div><dt>It can’t ask the government whether a return was filed.</dt><dd>A person types the number. Karna asks again if it looks strange or was used before.</dd></div>
+      <div><dt>It sends no WhatsApp and no email.</dt><dd>It writes the text. You send it.</dd></div>
+      <div><dt>It doesn’t work outside the office network.</dt><dd>There is no login for clients either.</dd></div>
+      <div><dt>It keeps no books and calculates no tax for a client.</dt><dd>That stays in your accounting software.</dd></div>
+    </dl>
+  </section>
+
+  <section class="ask" id="ask">
+    <h2>Questions</h2>
+    <div>
+      <details><summary>Can I use it now?</summary><p>No. First a CA has to confirm the dates and the bills, and somebody independent has to check the security. Until then Karna only knows made-up clients.</p></details>
+      <details><summary>Who builds it?</summary><p>A student, with the advice of a practising CA. An AI wrote the code and the tests. That is why people have to look at it before an office relies on it.</p></details>
+      <details><summary>What does it cost?</summary><p>That isn’t decided yet.</p></details>
+      <details><summary>What does an office need?</summary><p>One Windows computer that is on during office hours, and somebody who looks after it. The others use a browser, on a computer or a phone.</p></details>
+      <details><summary>How many people and clients?</summary><p>We planned for about 10 people and 200 clients, and tested with that and 5,000 tasks on one laptop. The morning page then took less than a tenth of a second there. No real office has used it yet.</p></details>
+      <details><summary>Why the name?</summary><p>Karna, <span lang="hi">कर्ण</span>, is the son of the sun in the Mahabharata, an archer who kept his word. So the sign is an arrow through the sun, worn like a tilak.</p></details>
+    </div>
+  </section>
+</main>
+<footer><svg aria-hidden="true"><use href="#mark"/></svg><p lang="hi" class="deva">कर्ण</p><p>Every office, client and number on this page is made up. This page sets no cookies and loads nothing from other servers.</p></footer>
+<script type="module" src="site.js"></script>
+</body>
+</html>
