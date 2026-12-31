@@ -46,7 +46,7 @@ try {
     }
   }
   const clients = await meera('/clients'), busy = clients.find((c) => c.name.startsWith('Lotus Traders')) ?? clients[0]
-  await shoot([['today', 'today'], ['board', 'tasks/look/board'], ['tasks', 'tasks'], ['task', `tasks/${late.id}`], ['client', `clients/${busy.id}`], ['papers', 'papers'], ['attendance', 'attendance'], ['fees', 'fees'], ['renewals', 'renewals'], ['dates', 'dates'], ['people', 'people'], ['hours', 'hours']], 1280, 800, 1.5)
+  await shoot([['today', 'today'], ['board', 'tasks/look/board'], ['tasks', 'tasks'], ['task', `tasks/${late.id}`], ['client', `clients/${busy.id}`], ['papers', 'papers'], ['attendance', 'attendance'], ['fees', 'fees'], ['renewals', 'renewals'], ['dates', 'dates'], ['people', 'people'], ['hours', 'hours'], ['calendar', 'tasks/look/month'], ['reports', 'reports'], ['register', 'register']], 1280, 800, 1.5)
   await shoot([['phone-today', 'today'], ['phone-task', `tasks/${task.id}`], ['phone-attendance', 'attendance']], 390, 780, 2)
   if (page.problems.length) console.log(page.problems)
 } finally { await app.stop() }
