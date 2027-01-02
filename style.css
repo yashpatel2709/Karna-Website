@@ -49,6 +49,7 @@ button, select, input { font: inherit; color: inherit; }
 .buttons { display: flex; flex-wrap: wrap; gap: .7rem; margin-top: 1.5rem; }
 .button { display: inline-flex; align-items: center; min-height: 52px; padding: .5rem 1.5rem; border-radius: 99px; background: #fff; font-weight: 500; text-decoration: none; border: 0; cursor: pointer; }
 .button.main { background: var(--plum); color: #fff; }
+.lead .wake { margin-top: .9rem; font-size: 1.05rem; }
 .button:hover { text-decoration: underline; }
 .state { grid-column: 1 / -1; border-top: 2px solid var(--plum); padding-top: .8rem; font-weight: 500; }
 

@@ -16,6 +16,8 @@ A plain website: no build, no packages, no cookies, nothing from other servers.
 
 The tools need the folder `Karna` beside this one, with built pages.
 
+“Try it” opens the online demo, https://karna-demo-tvq9.onrender.com/ It runs on Render's free plan, see `docs/ONLINE-DEMO.md` in Karna. If its address changes, change it in `index.html` (twice), here and in `tools/check.mjs`.
+
 ## Still open
 1. The name “Karna” is not checked for trademarks. Until then the line `robots` in `index.html` asks search engines to leave the page out.
 2. A native speaker has to read the Hindi and Gujarati message. The page says so.

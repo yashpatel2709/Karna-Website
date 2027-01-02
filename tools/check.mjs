@@ -37,6 +37,7 @@ try {
       }
     }
   }
+  assert.deepEqual(await page.run(() => [...document.querySelectorAll('a[href^="http"]')].map((a) => a.href)), ['https://karna-demo-tvq9.onrender.com/', 'https://karna-demo-tvq9.onrender.com/']) // the online demo, and no other website
   await has('10 last days')
   await page.run(() => { const s = document.querySelector('#gst'); s.value = 'gst:composition'; s.dispatchEvent(new Event('change', { bubbles: true })) })
   await has('5 last days')
